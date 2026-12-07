@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contacto — OWG</title>
+<meta name="description" content="Contacte a OWG: pedidos de informação, dúvidas ou interesse num imóvel.">
+<meta name="theme-color" content="#f5f5f3">
+<link rel="icon" href="admin/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Contacto</p>
+    <h1 class="display" data-content="contact_title"></h1>
+    <p class="lead" data-content="contact_intro"></p>
+  </div>
+</section>
+<div class="container contact-grid">
+  <ul class="info-list reveal">
+    <li><small>Email</small><a data-mailto="contact_email" href="#"></a></li>
+    <li><small>Telefone</small><a data-tel="contact_phone" href="#"></a></li>
+    <li><small>Morada</small><span data-content="contact_address"></span></li>
+    <li><small>Horário</small><span data-content="contact_hours"></span></li>
+  </ul>
+  <div class="panel reveal d1">
+    <form class="form" id="contactForm">
+      <div class="row">
+        <div class="field"><label for="cName">Nome</label><input class="input" id="cName" name="name" required autocomplete="name"><span class="err-text"></span></div>
+        <div class="field"><label for="cEmail">Email</label><input class="input" id="cEmail" name="email" type="email" required autocomplete="email"><span class="err-text"></span></div>
+      </div>
+      <div class="row">
+        <div class="field"><label for="cPhone">Telefone (opcional)</label><input class="input" id="cPhone" name="phone" type="tel" autocomplete="tel"><span class="err-text"></span></div>
+        <div class="field"><label for="cProp">Imóvel de interesse (opcional)</label><select class="select" id="cProp" name="property_id"><option value="">Nenhum — contacto geral</option></select><span class="err-text"></span></div>
+      </div>
+      <div class="field"><label for="cSubject">Assunto</label><input class="input" id="cSubject" name="subject" maxlength="200"><span class="err-text"></span></div>
+      <div class="field"><label for="cMsg">Mensagem</label><textarea class="textarea" id="cMsg" name="message" required data-min="10" maxlength="4000"></textarea><span class="err-text"></span></div>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-dark" type="submit">Enviar mensagem</button>
+      <div class="form-msg" role="status"></div>
+    </form>
+  </div>
+</div>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Propriedades — OWG</title>
+<meta name="description" content="Catálogo de imóveis para venda: filtre por tipologia, localização, preço e área.">
+<meta name="theme-color" content="#f5f5f3">
+<link rel="icon" href="admin/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="properties">
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Catálogo</p>
+    <h1 class="display">Propriedades</h1>
+    <p class="lead">Uma seleção de imóveis para venda. Use os filtros para encontrar o que procura.</p>
+  </div>
+</section>
+<section class="container" style="padding-bottom:clamp(64px,10vw,140px)">
+  <form class="filters" id="filters" onsubmit="return false" aria-label="Filtros de pesquisa">
+    <div class="field"><label for="fType">Tipologia</label><select class="select" id="fType"><option value="">Todas</option></select></div>
+    <div class="field"><label for="fLoc">Localização</label><select class="select" id="fLoc"><option value="">Todas</option></select></div>
+    <div class="field"><label for="fMin">Preço mínimo (€)</label><input class="input" id="fMin" type="number" min="0" step="10000" inputmode="numeric" placeholder="0"></div>
+    <div class="field"><label for="fMax">Preço máximo (€)</label><input class="input" id="fMax" type="number" min="0" step="10000" inputmode="numeric" placeholder="Sem limite"></div>
+    <div class="field"><label for="fArea">Área mínima (m²)</label><input class="input" id="fArea" type="number" min="0" step="10" inputmode="numeric" placeholder="0"></div>
+    <div class="field"><label for="fSort">Ordenar</label>
+      <select class="select" id="fSort"><option value="recent">Mais recentes</option><option value="price-asc">Preço: do mais baixo</option><option value="price-desc">Preço: do mais alto</option><option value="area-desc">Maior área</option></select></div>
+    <button type="button" class="btn btn-outline btn-sm" id="reset">Limpar</button>
+  </form>
+  <div class="result-bar"><span id="count" aria-live="polite"></span></div>
+  <div class="grid" id="grid"></div>
+</section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
