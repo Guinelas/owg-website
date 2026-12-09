@@ -62,7 +62,7 @@
         <div class="field"><label for="lPass">Palavra-passe</label><input class="input" id="lPass" type="password" autocomplete="current-password" required></div>
         <div class="err" id="lErr" role="alert"></div>
         <button class="btn block" type="submit">Entrar</button>
-        ${api.demo ? `<div class="demo"><b>Modo demonstração.</b> Os dados ficam apenas neste dispositivo. Palavra-passe: <b>${esc(C.DEMO_ADMIN_PASSWORD)}</b>. Para ligar à base de dados real, siga o README.</div>` : ''}
+        ${api.demo ? `<div class="demo"><b>Modo demonstração.</b> Os dados ficam apenas neste dispositivo. Palavra-passe: <b>${esc(C.DEMO_ADMIN_PASSWORD)}</b>.</div>` : ''}
       </form></div>`;
     $('#loginForm').addEventListener('submit', async e => {
       e.preventDefault();
